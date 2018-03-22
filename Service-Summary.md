@@ -84,11 +84,19 @@ Language: Python
 
 Contact: John Root
 
+### Redaction service
+
+Remove or reinstate annotations or IIIF content. Provides APIs for FE applications to enqueue moderation items, or to act upon moderation items (via Winston-UI).
+
 ## Winston-UI
 
 Language: Javascript
 
 Contact: Adam M
+
+### Summary
+
+Front end management interface for working with items in Winston's queue. Primary user-facing tool for admins to redact or reinstate content.
 
 ## Sorting Room
 
