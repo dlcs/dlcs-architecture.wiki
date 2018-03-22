@@ -99,3 +99,13 @@ Contact: Adam M
 ### Summary
 
 The Sorting Room takes a IIIF manifest and provides a UI to cut that manifest up into smaller manifests and POST those Manifests to Presley. Can also POST to Omeka S.
+
+## Meros
+
+Language: Python
+
+Contact: Matt
+
+### Summary
+
+Still proof of concept, and not deployed anywhere. Indexes IIIF Presentation API objects (Collections, Manifests) and builds a graph of their structure. Provides a 'within' service that can tell for any given point in the graph which objects are 'within' that object. Intended to be used to provide IIIF Content Search services on objects at a level higher than Manifest.
