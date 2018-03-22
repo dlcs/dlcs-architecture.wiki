@@ -60,7 +60,7 @@ Language: Java
 
 Contact: Sarah Cox
 
-Index plaintext (Barbarella) and W3C Web Annotations (Pygar) (via IRIS messages) for indexing into Mathmos.
+Parse plaintext (Barbarella) and W3C Web Annotations (Pygar) -- triggered via IRIS messages and then fetched from Starsky, and Elucidate respectively -- for indexing into Mathmos.
 
 ## Elucidate
 
