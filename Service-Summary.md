@@ -14,6 +14,8 @@ IIIF Presentation API CRUD server.
 
 ## Starsky
 
+https://github.com/dlcs/starsky
+
 Language: Python
 
 Contact: John Root
@@ -38,6 +40,8 @@ Natural language processing. Montague takes IIIF canvases as input and outputs t
 
 ## Mathmos
 
+https://github.com/dlcs/the-mathmos-server
+
 Language: Java (with ElasticSearch)
 
 Contact: Sarah Cox
@@ -47,6 +51,8 @@ Contact: Sarah Cox
 IIIF Content Search API and autocomplete. Indexes annotations and plaintext, via Pygar and Barbarella (see below). Uses Starsky to provide bounding boxes for search hits.
 
 ## Elucidate
+
+https://github.com/dlcs/elucidate-server
 
 Language: Java (with PostgreSQL)
 
