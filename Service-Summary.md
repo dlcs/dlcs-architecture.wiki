@@ -52,6 +52,16 @@ Contact: Sarah Cox
 
 IIIF Content Search API and autocomplete. Indexes annotations and plaintext, via Pygar and Barbarella (see below). Uses Starsky to provide bounding boxes for search hits.
 
+## Barbarella and Pygar
+
+https://github.com/digirati-co-uk/mathmos-iris-integration
+
+Language: Java
+
+Contact: Sarah Cox
+
+Index plaintext (Barbarella) and W3C Web Annotations (Pygar) (via IRIS messages) for indexing into Mathmos.
+
 ## Elucidate
 
 https://github.com/dlcs/elucidate-server
