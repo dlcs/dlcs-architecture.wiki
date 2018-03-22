@@ -6,12 +6,6 @@ In no particular order. Fix it up.
 
 Language: Python (Django + PostgreSQL)
 
-Public facing: Yes
-
-Web interface: Yes
-
-Iris-enabled: Yes
-
 Contact: John Root
 
 ### Summary: 
@@ -21,17 +15,11 @@ IIIF Presentation API CRUD server.
 
 ## Montague
 
-Montague Processor: https://github.com/digirati-co-uk/montague_processor
+https://github.com/digirati-co-uk/montague_processor
 
-Montague Listener: https://github.com/digirati-co-uk/montague_listener
+https://github.com/digirati-co-uk/montague_listener
 
-Language: Python 3.x
-
-Public facing: No
-
-Web interface: No
-
-Iris-enabled: Yes
+Language: Python 3.x (with Spacy 2.x)
 
 Contact: Matt
 
