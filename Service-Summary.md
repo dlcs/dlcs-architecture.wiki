@@ -1,6 +1,6 @@
 # Services
 
-In no particular order. Fix it up.
+In no particular order. Fix it up. Services should link to more detailed pages about each service.
 
 ## Presley
 
