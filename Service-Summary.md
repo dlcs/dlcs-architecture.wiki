@@ -12,6 +12,15 @@ Contact: John Root
 
 IIIF Presentation API CRUD server.
 
+## Starsky
+
+Language: Python
+
+Contact: John Root
+
+### Summary: 
+
+OCR normalisation and OCR creation. Takes existing hOCR, METS-Alto, or Google Vision OCR data, and transforms into simple JSON format with words and coordinates on S3. Can create new OCR via Google Vision. Provides APIs to return coordinates and plaintext.
 
 ## Montague
 
