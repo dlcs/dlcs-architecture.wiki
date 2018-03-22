@@ -34,4 +34,24 @@ Contact: Matt
 
 ### Summary: 
 
-Natural language processing. Montague takes IIIF canvases as input and outputs tagging W3C Web Annotations with Named Entities. Can optionally use custom vocabulary/patterns for matching.
+Natural language processing. Montague takes IIIF canvases as input and outputs tagging W3C Web Annotations with Named Entities. Can optionally use custom vocabulary/patterns for matching. Uses Starsky to provide bounding boxes for search hits.
+
+## Mathmos
+
+Language: Java (with ElasticSearch)
+
+Contact: Sarah Cox
+
+### Summary
+
+IIIF Content Search API and autocomplete. Indexes annotations and plaintext, via Pygar and Barbarella (see below). Uses Starsky to provide bounding boxes for search hits.
+
+## Elucidate
+
+Language: Java (with PostgreSQL)
+
+Contact: Daniel Grant
+
+### Summary
+
+W3C and OA annotation server. Provides an extensive range of additional service API endpoints that go beyond the W3C Web Annotation Protocol.
