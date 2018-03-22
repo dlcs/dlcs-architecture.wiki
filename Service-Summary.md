@@ -63,3 +63,29 @@ Contact: Daniel Grant
 ### Summary
 
 W3C and OA annotation server. Provides an extensive range of additional service API endpoints that go beyond the W3C Web Annotation Protocol.
+
+## Tacsi
+
+## Tacsi-UI
+
+## Winston
+
+Language: Python
+
+Contact: John Root
+
+## Winston-UI
+
+Language: Javascript
+
+Contact: Adam M
+
+## Sorting Room
+
+Language: Javascript
+
+Contact: Adam M
+
+### Summary
+
+The Sorting Room takes a IIIF manifest and provides a UI to cut that manifest up into smaller manifests and POST those Manifests to Presley. Can also POST to Omeka S.
