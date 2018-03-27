@@ -147,7 +147,7 @@ Contact: Matt
 
 ### Summary:
 
-Proxies the 'named query' manifests provided by DLCS Orchestrator, decorates with some IDA specific metadata (taken from a CSV), and returns the manifests as a collection that is used by Sorting Room (https://manifests.dlcs-ida.org/rollcollection). Also has endpoints for, cached top level IIIF Collection for all manifests in Presley [https://manifests.dlcs-ida.org/top) and cache bypassing/cache refreshing top level IIIF Collection (https://manifests.dlcs-ida.org/refreshtop).
+Proxies the 'named query' manifests provided by DLCS Orchestrator, decorates with some IDA specific metadata (taken from a CSV), and returns the manifests as a collection that is used by Sorting Room (https://manifests.dlcs-ida.org/rollcollection). Also has endpoints for, cached top level IIIF Collection for all manifests in Presley (https://manifests.dlcs-ida.org/top) and cache bypassing/cache refreshing top level IIIF Collection (https://manifests.dlcs-ida.org/refreshtop).
 
 ## Meros
 
