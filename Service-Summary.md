@@ -12,6 +12,18 @@ Contact: Adam Christie
 
 Provides image ingest, image conversion, thumbnail generation, 'named query' manifests, orchestration and caching of images, etc. IIIF Image API services on all DLCS projects are provided by Imagey/Orchestrator. Uses jp2iser (https://github.com/john-root/jp2iser) for image conversion.
 
+## Iris
+
+https://github.com/digirati-co-uk/iris4j  (Java)
+
+https://github.com/john-root/iris (Python)
+
+Contact: John Root / Daniel Grant
+
+### Summary
+
+Iris is not a service as such, but rather an AWS SNS topic, and multiple subscribed SQS queues. Services on the DLCS use one of two libraries (above) to pull messages/jobs from the queue. Service integration between DLCS services is driven by Iris as message bus.
+
 
 ## Presley
 
