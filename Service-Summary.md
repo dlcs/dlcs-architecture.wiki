@@ -12,6 +12,9 @@ Contact: Adam Christie
 
 Provides image ingest, image conversion, thumbnail generation, 'named query' manifests, orchestration and caching of images, etc. IIIF Image API services on all DLCS projects are provided by Imagey/Orchestrator. Uses jp2iser (https://github.com/john-root/jp2iser) for image conversion.
 
+Original documentation, now in need of an update:
+https://dlcs.gitbooks.io/book/content/
+
 ## Iris
 
 https://github.com/digirati-co-uk/iris4j  (Java)
