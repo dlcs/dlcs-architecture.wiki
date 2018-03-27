@@ -60,7 +60,7 @@ Language: Java
 
 Contact: Sarah Cox
 
-Parse plaintext (Barbarella) and W3C Web Annotations (Pygar) -- triggered via IRIS messages and then fetched from Starsky, and Elucidate respectively -- for indexing into Mathmos.
+Parse plaintext (Barbarella) and W3C Web Annotations (Pygar) -- triggered via IRIS messages and then fetched from Starsky, and Elucidate respectively -- for indexing into Mathmos. Barbarella also posts a new search service to a manifest once every canvas in that manifest has been indexed by Mathmos.
 
 ## Elucidate
 
@@ -72,13 +72,36 @@ Contact: Daniel Grant
 
 ### Summary
 
-W3C and OA annotation server. Provides an extensive range of additional service API endpoints that go beyond the W3C Web Annotation Protocol.
+W3C and OA annotation server. Provides an extensive range of additional service API endpoints that go beyond the W3C Web Annotation Protocol. See: https://github.com/dlcs/elucidate-server/blob/master/USAGE.md
 
 ## Tacsi
 
+https://github.com/john-root/tacsi
+
+Language: Python (ElasticSearch)
+
+Contact: John Root
+
+### Summary
+
+Manages 'topics' on IDA. Has API operations to create new topics, merge existing topics, delete existing topics,  bulk update existing annotations in Elucidate, and export rules (as a CSV in S3) for Montague to use in tagging new canvases. Topic index also used by Omeka S (for IDA) for topic class/topic types pages.
+
 ## Tacsi-UI
 
+https://github.com/digirati-co-uk/tacsi-ui
+
+Language: JS
+
+Contact: Adam M / Stephen ? (Original code was Bogdan with Ville for UX)
+
+### Summary
+
+Provides use interface for Tacsi, and calls Tacsi APIs for topic management.
+
+
 ## Winston
+
+https://github.com/digirati-co-uk/winston
 
 Language: Python
 
@@ -86,9 +109,11 @@ Contact: John Root
 
 ### Redaction service
 
-Remove or reinstate annotations or IIIF content. Provides APIs for FE applications to enqueue moderation items, or to act upon moderation items (via Winston-UI).
+Remove or reinstate annotations or IIIF content. Provides APIs for FE applications to enqueue moderation items, or to act upon moderation items (via Winston-UI). See: https://github.com/digirati-co-uk/winston/wiki
 
 ## Winston-UI
+
+https://github.com/digirati-co-uk/winston-ui
 
 Language: Javascript
 
@@ -100,6 +125,10 @@ Front end management interface for working with items in Winston's queue. Primar
 
 ## Sorting Room
 
+https://github.com/dlcs/sorting-room
+
+N.B. Branch deployed is based on the alpha-mint branch, _not_ master.
+
 Language: Javascript
 
 Contact: Adam M
@@ -107,6 +136,18 @@ Contact: Adam M
 ### Summary
 
 The Sorting Room takes a IIIF manifest and provides a UI to cut that manifest up into smaller manifests and POST those Manifests to Presley. Can also POST to Omeka S.
+
+## IDA Manifest Proxy
+
+https://github.com/digirati-co-uk/ida-manifest-proxy
+
+Language: Python (Flask)
+
+Contact: Matt
+
+### Summary:
+
+Proxies the 'named query' manifests provided by DLCS Orchestrator, decorates with some IDA specific metadata (taken from a CSV), and returns the manifests as a collection that is used by Sorting Room (https://manifests.dlcs-ida.org/rollcollection)[https://manifests.dlcs-ida.org/rollcollection]. Also has endpoints for, cached top level IIIF Collection for all manifests in Presley (https://manifests.dlcs-ida.org/top)[https://manifests.dlcs-ida.org/top] and cache bypassing/cache refreshing top level IIIF Collection (https://manifests.dlcs-ida.org/refreshtop)[https://manifests.dlcs-ida.org/refreshtop].
 
 ## Meros
 
