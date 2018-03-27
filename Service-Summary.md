@@ -1,6 +1,6 @@
 # Services
 
-In no particular order. Fix it up. Services should link to more detailed pages about each service.
+In no particular order, and a work in progress.
 
 ## DLCS Imagey / Orchestrator
 
