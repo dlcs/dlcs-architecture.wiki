@@ -2,6 +2,17 @@
 
 In no particular order. Fix it up. Services should link to more detailed pages about each service.
 
+## DLCS Imagey / Orchestrator
+
+Language: .NET
+
+Contact: Adam Christie
+
+### Summary
+
+Provides image ingest, image conversion, thumbnail generation, 'named query' manifests, orchestration and caching of images, etc. IIIF Image API services on all DLCS projects are provided by Imagey/Orchestrator.
+
+
 ## Presley
 
 https://github.com/john-root/presley
