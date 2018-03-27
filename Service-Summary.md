@@ -162,6 +162,18 @@ Contact: Matt
 
 Proxies W3C Web Annotations from Elucidate, and returns them as basic OpenAnnotation annotation lists that can be embedded in IIIF Presentation API 2.x manifests as otherContent, and which have been tested to work with Mirador. Montague POSTs Brilleaux URIs as otherContent to IIIF Canvases when each canvas has been tagged during named entity recognition.
 
+## Omeka-S Modules
+
+https://github.com/digirati-co-uk/omeka-modules
+
+Language: PHP
+
+Contact: Gary Tierney / Stephen Fraser
+
+### Summary:
+
+Assorted Omeka S modules for interaction with Elucidate, import of IIIF content, import of capture modules, rendering of Omeka front-end/themes, etc.
+
 
 ## Meros
 
