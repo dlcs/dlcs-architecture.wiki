@@ -162,6 +162,81 @@ Contact: Matt
 
 Proxies W3C Web Annotations from Elucidate, and returns them as basic OpenAnnotation annotation lists that can be embedded in IIIF Presentation API 2.x manifests as otherContent, and which have been tested to work with Mirador. Montague POSTs Brilleaux URIs as otherContent to IIIF Canvases when each canvas has been tagged during named entity recognition.
 
+## IDA Mirador Proxy
+
+https://github.com/digirati-co-uk/ida-mirador-proxy
+
+Language: Python (Flask) 
+
+Contact: Matt
+
+### Summary
+
+Provides a containerised instance of Mirador on IDA which can accept manifest and canvas URIs as URI parameters and render Mirador with the relevant manifest and canvas loaded.
+
+## IDA IIIF Bookmarks
+
+https://github.com/digirati-co-uk/ida-iiif-bookmarks
+
+Language: Python (Flask)
+
+Contact: Matt
+
+### Summary
+
+Returns user bookmarking annotations (in Elucidate) as a IIIF Collection. Deployed on IDA, but not linked anywhere from Omeka site.
+
+
+## IDA Annotation Listener
+
+https://github.com/digirati-co-uk/ida-annotation-topics
+
+Language: Python
+
+Contact: Matt
+
+## Summary
+
+Decorates Elucidate annotations (via Iris listening) with IDA topic uris which are inferred from the annotation JSON body. N.B. deploy status unclear, this was only a stop-gap temporary service.
+
+## Trolls (IDA)
+
+https://github.com/john-root/trolls
+
+Language: Python
+
+Contact: John Root
+
+## Summary
+
+Annotates IIIF Presentation API contact (created via the Sorting Room) with their Microfilm Series and Microfilm Roll, so that Roll and Series are available (as topics) in IDA for aggregation of manifests by source.
+
+
+## IDA Topic Collection
+
+https://github.com/digirati-co-uk/ida-topic-collection
+
+Language: Python (Flask)
+
+Contact: Matt
+
+### Summary
+
+Lightweight proxy (on the Brilleaux model) that returns IDA Topics as IIIF Collections. _Not deployed on IDA yet._
+
+
+## IDA Activity Streams
+
+https://github.com/digirati-co-uk/ida-activity-streams
+
+Language: Python (Flask + Redis) 
+
+Contact: Matt
+
+### Summary
+
+Provides IIIIF Collections (e.g. from the IDA Manifest Proxy) as Activity Streams for IIIF Discovery. _Not deployed on IDA yet._
+
 ## Omeka-S Modules
 
 https://github.com/digirati-co-uk/omeka-modules
