@@ -149,6 +149,20 @@ Contact: Matt
 
 Proxies the 'named query' manifests provided by DLCS Orchestrator, decorates with some IDA specific metadata (taken from a CSV), and returns the manifests as a collection that is used by Sorting Room (https://manifests.dlcs-ida.org/rollcollection). Also has endpoints for, cached top level IIIF Collection for all manifests in Presley (https://manifests.dlcs-ida.org/top) and cache bypassing/cache refreshing top level IIIF Collection (https://manifests.dlcs-ida.org/refreshtop).
 
+
+## Brilleaux
+
+https://github.com/digirati-co-uk/brilleaux
+
+Language: Python (Flask)
+
+Contact: Matt
+
+### Summary:
+
+Proxies W3C Web Annotations from Elucidate, and returns them as basic OpenAnnotation annotation lists that can be embedded in IIIF Presentation API 2.x manifests as otherContent, and which have been tested to work with Mirador. Montague POSTs Brilleaux URIs as otherContent to IIIF Canvases when each canvas has been tagged during named entity recognition.
+
+
 ## Meros
 
 Language: Python
