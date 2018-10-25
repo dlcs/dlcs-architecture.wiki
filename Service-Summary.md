@@ -27,6 +27,7 @@ Contact: John Root / Daniel Grant
 
 Iris is not a service as such, but rather an AWS SNS topic, and multiple subscribed SQS queues. Services on the DLCS use one of two libraries (above) to pull messages/jobs from the queue. Service integration between DLCS services is driven by Iris as message bus.
 
+Iris codebase recently enhanced to provide more granular configuration information that can be used to configure DLCS services on a per-canvas or per-session basis.
 
 ## Presley
 
