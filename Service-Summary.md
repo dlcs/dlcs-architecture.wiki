@@ -296,8 +296,7 @@ Contact: Gary Tierney / Stephen Fraser
 
 Assorted Omeka S modules for interaction with Elucidate, import of IIIF content, import of capture modules, rendering of Omeka front-end/themes, etc.
 
-
-## Meros
+## Jane-Founda
 
 Language: Python
 
@@ -305,4 +304,14 @@ Contact: Matt
 
 ### Summary
 
-Still proof of concept, and not deployed anywhere. Indexes IIIF Presentation API objects (Collections, Manifests) and builds a graph of their structure. Provides a 'within' service that can tell for any given point in the graph which objects are 'within' that object. Intended to be used to provide IIIF Content Search services on objects at a level higher than Manifest.
+IIIF Search Service.
+
+Indexes annotations and full text, and provides:
+
+* IIIF Content Search Autocomplete
+* IIIF Content Search
+* Search across
+* Topic/theme summary
+* IIIF aggregation
+
+Uses Elasticsearch and Python.
